@@ -13,7 +13,7 @@ git pull
 
 
 git add .
-git commit -m "feat: 스택 큐 문제풀이"
+git commit -m "feat: 간단 계산까지 완료"
 git push
 
 git commit -m "feat: 함수형 인터페이스"
