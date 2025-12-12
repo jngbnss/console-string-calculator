@@ -21,6 +21,13 @@ class CalculateTest {
     @Test
     void input_has_invalid_character(){
         assertThrows(IllegalArgumentException.class,()->new Calculate("1,a,2"));
+
+    }
+
+    @Test
+    void 커스텀_구분자_계산(){
+        Calculate calculate = new Calculate("//;\n1;2;3");
+        assertEquals(6,calculate.calculate());
     }
 
 }
